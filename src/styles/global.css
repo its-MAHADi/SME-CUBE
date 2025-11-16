@@ -1,0 +1,31 @@
+/* src/styles/global.css */
+
+/* Marquee animation */
+@keyframes marquee {
+  0%   { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.marquee {
+  white-space: nowrap;
+  display: block;
+  overflow: hidden;
+}
+
+.marquee .marquee-content {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 18s linear infinite;
+}
+
+/* subtle glass button shadow used in multiple sections */
+.glass-btn {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 20px rgba(16,24,40,0.06);
+}
+
+/* small responsive tweak if needed */
+@media (max-width: 640px) {
+  .marquee .marquee-content { animation-duration: 12s; }
+}
